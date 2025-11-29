@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_break_even"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Калькулятор безубыточности" />
+        <item
+            android:id="@+id/nav_optimal_sale"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="Калькулятор продажи" />
+        <item
+            android:id="@+id/nav_net_profit"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Калькулятор прибыли" />
+    </group>
+</menu>
