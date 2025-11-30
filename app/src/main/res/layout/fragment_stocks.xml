@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:colorBackground">
+
+    <EditText
+        android:id="@+id/search_stock"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Поиск"
+        android:padding="12dp"
+        android:background="@drawable/edittext_border"
+        android:textColor="@color/textPrimaryDark"
+        android:textColorHint="@android:color/darker_gray" />
+
+    <ProgressBar
+        android:id="@+id/stocks_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="gone"
+        android:padding="12dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/stocks_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="10dp" />
+
+</LinearLayout>

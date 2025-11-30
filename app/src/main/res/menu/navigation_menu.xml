@@ -3,7 +3,7 @@
     <group android:checkableBehavior="single">
         <item
             android:id="@+id/nav_break_even"
-            android:icon="@android:drawable/ic_menu_agenda"
+            android:icon="@android:drawable/ic_menu_view"
             android:title="Калькулятор безубыточности" />
         <item
             android:id="@+id/nav_optimal_sale"
@@ -13,5 +13,10 @@
             android:id="@+id/nav_net_profit"
             android:icon="@android:drawable/ic_menu_recent_history"
             android:title="Калькулятор прибыли" />
+        <!-- НОВЫЙ ПУНКТ -->
+        <item
+            android:id="@+id/nav_stocks"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Курс акций" />
     </group>
 </menu>

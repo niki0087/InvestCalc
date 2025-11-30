@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Название и тикер -->
+        <TextView
+            android:id="@+id/detail_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Название компании"
+            android:textColor="@android:color/white"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/detail_ticker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AAPL"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="16sp"
+            android:paddingBottom="12dp"/>
+
+        <!-- Цена -->
+        <TextView
+            android:id="@+id/detail_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Цена: —"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:paddingBottom="16dp"/>
+
+        <!-- Сообщение: нет данных -->
+        <TextView
+            android:id="@+id/detail_no_data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Нет данных"
+            android:textColor="#FFCC00"
+            android:textSize="18sp"
+            android:visibility="gone"
+            android:paddingBottom="12dp"/>
+
+        <!-- График -->
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/stockChart"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- BIDS -->
+        <TextView
+            android:id="@+id/tvBids"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BIDS:"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:paddingTop="8dp" />
+
+        <!-- ASKS -->
+        <TextView
+            android:id="@+id/tvAsks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ASKS:"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:paddingTop="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,7 @@
+[
+  { "figi": "BBG000B9XRY4", "ticker": "AAPL", "name": "Apple Inc.", "price": "150.23" },
+  { "figi": "BBG000BLNNH6", "ticker": "MSFT", "name": "Microsoft Corp.", "price": "330.10" },
+  { "figi": "BBG000BPH459", "ticker": "SBER", "name": "Sberbank", "price": "200.50" },
+  { "figi": "BBG000BVVVZ3", "ticker": "GAZP", "name": "Gazprom", "price": "140.75" }
+  // ... полный список здесь
+]

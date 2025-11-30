@@ -1,3 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">InvestCalc</string>
+    <string name="app_name">Invest Calc</string>
+
+    <!-- Drawer toggle -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Menu items -->
+    <string name="menu_break_even">Калькулятор безубыточности</string>
+    <string name="menu_optimal_sale">Калькулятор продажи</string>
+    <string name="menu_net_profit">Калькулятор прибыли</string>
+    <string name="menu_stocks">Курс акций</string>
+    <string name="tinkoff_token"></string>
+
 </resources>
